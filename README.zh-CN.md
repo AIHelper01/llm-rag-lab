@@ -26,7 +26,9 @@
 全课只有一个环境：**uv 工程就在仓库根**（`pyproject.toml` + `uv.lock` + `.python-version`），中英两侧共用同一个 `.venv`。
 
 ```bash
-git clone https://gitee.com/coderwillyan/llm-rag-lab.git
+# 可从 GitHub 克隆，也可使用 Gitee 镜像。
+git clone https://github.com/AIHelper01/llm-rag-lab.git
+# git clone https://gitee.com/coderwillyan/llm-rag-lab.git   # Gitee 镜像，按需换成上面这行
 cd llm-rag-lab
 uv sync                       # 装齐依赖（首次会下载 Python 3.12 与依赖包）
 uv run jupyter lab            # 启动 JupyterLab

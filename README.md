@@ -26,7 +26,9 @@ Suggested order: C01 to C06, then the capstone (baseline notebook first, advance
 One environment for the whole course: the **uv project lives in the repository root** (`pyproject.toml` + `uv.lock` + `.python-version`), and both language editions share the same `.venv`.
 
 ```bash
-git clone https://gitee.com/coderwillyan/llm-rag-lab.git
+# Clone from GitHub, or use the Gitee mirror.
+git clone https://github.com/AIHelper01/llm-rag-lab.git
+# git clone https://gitee.com/coderwillyan/llm-rag-lab.git   # Gitee mirror, swap with the line above if needed
 cd llm-rag-lab
 uv sync                       # installs all dependencies (first run may download Python 3.12)
 uv run jupyter lab            # start JupyterLab
